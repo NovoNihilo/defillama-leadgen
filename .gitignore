@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.so
+
+# Output files (don't commit scored leads - could be sensitive)
+leads_scored_final.csv
+
+# OS files
+.DS_Store

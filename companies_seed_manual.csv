@@ -1,0 +1,148 @@
+company,domain,url,type,notes
+JPMorgan Digital Assets,jpmorgan.com,https://jpmorgan.com,Investment Bank,JPM Coin and Onyx division
+Goldman Sachs Digital Assets,goldmansachs.com,https://goldmansachs.com,Investment Bank,Active in tokenization and digital assets
+Citi Digital Assets,citigroup.com,https://citigroup.com,Investment Bank,Treasury and Trade Solutions blockchain
+Morgan Stanley,morganstanley.com,https://morganstanley.com,Investment Bank,Digital asset wealth management
+Bank of America Digital Assets,bankofamerica.com,https://bankofamerica.com,Investment Bank,Blockchain and crypto research
+Wells Fargo Digital,wellsfargo.com,https://wellsfargo.com,Investment Bank,Exploring digital asset custody
+BNY Mellon Digital,bnymellon.com,https://bnymellon.com,Custody,Digital asset custody platform
+State Street Digital,statestreet.com,https://statestreet.com,Custody,Digital asset solutions
+Northern Trust,northerntrust.com,https://northerntrust.com,Custody,Digital assets custody
+US Bank Digital Assets,usbank.com,https://usbank.com,Custody,NYDIG partnership for custody
+PNC Digital Assets,pnc.com,https://pnc.com,Custody,Exploring digital asset services
+Fidelity Digital Assets,fidelitydigitalassets.com,https://fidelitydigitalassets.com,Custody,Institutional crypto custody
+Coinbase Institutional,coinbase.com,https://coinbase.com,Custody,Prime and custody for institutions
+BitGo,bitgo.com,https://bitgo.com,Custody,Multi-sig custody and stablecoin infrastructure
+Anchorage Digital,anchorage.com,https://anchorage.com,Custody,OCC-chartered digital asset bank
+Fireblocks,fireblocks.com,https://fireblocks.com,Custody,Institutional digital asset platform
+Copper,copper.co,https://copper.co,Custody,Digital asset custody and prime services
+Standard Chartered Zodia,zodia.io,https://zodia.io,Custody,Zodia Custody joint venture
+Komainu,komainu.com,https://komainu.com,Custody,Institutional custody (Nomura/Ledger JV)
+Gemini,gemini.com,https://gemini.com,Custody,Regulated exchange and custody
+Bakkt,bakkt.com,https://bakkt.com,Custody,Institutional digital asset platform
+Galaxy Digital,galaxy.com,https://galaxy.com,Investment Bank,Research and trading desk
+Kraken Institutional,kraken.com,https://kraken.com,Custody,Institutional services
+Paxos,paxos.com,https://paxos.com,Fintech,Stablecoin issuer (USDP PYUSD) and infrastructure
+Circle,circle.com,https://circle.com,Fintech,USDC issuer
+Tether,tether.to,https://tether.to,Fintech,USDT issuer
+PayPal Crypto,paypal.com,https://paypal.com,Fintech,PYUSD issuer
+Stripe Treasury,stripe.com,https://stripe.com,Fintech,Stablecoin infrastructure
+Visa Crypto,visa.com,https://visa.com,Fintech,Stablecoin settlement pilots
+Mastercard Digital Assets,mastercard.com,https://mastercard.com,Fintech,CBDC and stablecoin programs
+Standard Chartered,sc.com,https://sc.com,Investment Bank,Digital assets and tokenization
+Societe Generale FORGE,sgforge.com,https://sgforge.com,Investment Bank,Digital assets platform
+HSBC Digital Assets,hsbc.com,https://hsbc.com,Investment Bank,Custody and tokenization
+UBS Digital Assets,ubs.com,https://ubs.com,Investment Bank,Tokenization platform
+Deutsche Bank Digital Assets,db.com,https://db.com,Investment Bank,Digital asset custody plans
+Nomura Digital Assets,nomura.com,https://nomura.com,Investment Bank,Laser Digital subsidiary
+Jefferies,jefferies.com,https://jefferies.com,Investment Bank,Digital assets research
+Cantor Fitzgerald,cantor.com,https://cantor.com,Investment Bank,Crypto and stablecoin exposure
+Barclays Digital Assets,barclays.com,https://barclays.com,Investment Bank,Exploring crypto services
+Credit Suisse (UBS),credit-suisse.com,https://credit-suisse.com,Investment Bank,Digital assets division
+BNP Paribas Digital Assets,bnpparibas.com,https://bnpparibas.com,Investment Bank,Securities services blockchain
+ING Digital Assets,ing.com,https://ing.com,Investment Bank,Blockchain initiatives
+Mizuho Digital Assets,mizuhogroup.com,https://mizuhogroup.com,Investment Bank,Japan digital asset platform
+MUFG Digital Assets,mufg.jp,https://mufg.jp,Investment Bank,Japanese mega-bank crypto initiatives
+DRW Cumberland,cumberland.io,https://cumberland.io,Trading Firm,Institutional crypto liquidity
+Jump Crypto,jumpcrypto.com,https://jumpcrypto.com,Trading Firm,Market making and research
+Wintermute,wintermute.com,https://wintermute.com,Trading Firm,Algorithmic trading and liquidity
+B2C2,b2c2.com,https://b2c2.com,Trading Firm,Institutional liquidity
+Jane Street Digital Assets,janestreet.com,https://janestreet.com,Trading Firm,Quantitative trading
+Hudson River Trading,hudsonrivertrading.com,https://hudsonrivertrading.com,Trading Firm,Algorithmic trading
+GSR Markets,gsr.io,https://gsr.io,Trading Firm,Digital asset market maker
+FalconX,falconx.io,https://falconx.io,Trading Firm,Prime brokerage and trading
+Deloitte Digital Assets,deloitte.com,https://deloitte.com,Consulting,Blockchain and digital assets practice
+PwC Digital Assets,pwc.com,https://pwc.com,Consulting,Crypto and digital assets advisory
+EY Blockchain,ey.com,https://ey.com,Consulting,Blockchain and tokenization
+KPMG Digital Assets,kpmg.com,https://kpmg.com,Consulting,Crypto advisory services
+Accenture Blockchain,accenture.com,https://accenture.com,Consulting,Digital assets and DeFi
+McKinsey Digital,mckinsey.com,https://mckinsey.com,Consulting,Fintech and digital assets
+BCG Digital Ventures,bcg.com,https://bcg.com,Consulting,Blockchain and crypto practice
+Oliver Wyman Digital,oliverwyman.com,https://oliverwyman.com,Consulting,Digital assets advisory
+Bain Digital Assets,bain.com,https://bain.com,Consulting,Crypto strategy consulting
+AlixPartners,alixpartners.com,https://alixpartners.com,Consulting,Digital transformation and crypto
+Capgemini Blockchain,capgemini.com,https://capgemini.com,Consulting,Blockchain solutions
+Messari,messari.io,https://messari.io,Research,Crypto research and data
+The Block Research,theblock.co,https://theblock.co,Research,Crypto market intelligence
+Delphi Digital,delphidigital.io,https://delphidigital.io,Research,Digital assets research
+Kaiko,kaiko.com,https://kaiko.com,Data Provider,Crypto market data
+Glassnode,glassnode.com,https://glassnode.com,Data Provider,On-chain analytics
+Nansen,nansen.ai,https://nansen.ai,Data Provider,Blockchain analytics
+Chainalysis,chainalysis.com,https://chainalysis.com,Data Provider,Blockchain data and compliance
+Elliptic,elliptic.co,https://elliptic.co,Data Provider,Crypto compliance and risk
+TRM Labs,trmlabs.com,https://trmlabs.com,Data Provider,Blockchain intelligence
+Dune Analytics,dune.com,https://dune.com,Data Provider,Blockchain data analytics
+Coin Metrics,coinmetrics.io,https://coinmetrics.io,Data Provider,Crypto data and indexes
+Amberdata,amberdata.io,https://amberdata.io,Data Provider,Digital asset data infrastructure
+CoinGecko,coingecko.com,https://coingecko.com,Data Provider,Crypto data aggregator
+21.co,21.co,https://21.co,Research,Crypto research and data
+Arkham Intelligence,arkhamintelligence.com,https://arkhamintelligence.com,Data Provider,On-chain intelligence platform
+IntoTheBlock,intotheblock.com,https://intotheblock.com,Data Provider,AI-powered crypto analytics
+Santiment,santiment.net,https://santiment.net,Data Provider,Crypto behavior analytics
+TokenTerminal,tokenterminal.com,https://tokenterminal.com,Data Provider,Crypto financial metrics
+DeFiLlama Competitors,coingecko.com,https://coingecko.com,Data Provider,DeFi TVL tracking
+BlackRock,blackrock.com,https://blackrock.com,Asset Manager,Bitcoin ETF and tokenization initiatives
+Fidelity Investments,fidelity.com,https://fidelity.com,Asset Manager,Digital assets division
+Vanguard,vanguard.com,https://vanguard.com,Asset Manager,Exploring digital assets
+Charles Schwab,schwab.com,https://schwab.com,Asset Manager,Crypto and digital assets
+T. Rowe Price,troweprice.com,https://troweprice.com,Asset Manager,Digital assets research
+Franklin Templeton,franklintempleton.com,https://franklintempleton.com,Asset Manager,OnChain US Govt Money Fund on blockchain
+Invesco,invesco.com,https://invesco.com,Asset Manager,Crypto and digital asset products
+WisdomTree,wisdomtree.com,https://wisdomtree.com,Asset Manager,Blockchain and crypto products
+VanEck,vaneck.com,https://vaneck.com,Asset Manager,Bitcoin and crypto ETFs
+Grayscale,grayscale.com,https://grayscale.com,Asset Manager,Digital asset investment products
+Bitwise,bitwiseinvestments.com,https://bitwiseinvestments.com,Asset Manager,Crypto index funds
+21Shares,21shares.com,https://21shares.com,Asset Manager,Crypto ETPs
+ProShares,proshares.com,https://proshares.com,Asset Manager,Bitcoin futures ETFs
+Valkyrie Funds,valkyriefunds.com,https://valkyriefunds.com,Asset Manager,Digital asset investment products
+Hashdex,hashdex.com,https://hashdex.com,Asset Manager,Crypto asset management
+PayPal,paypal.com,https://paypal.com,Fintech,Crypto services and PYUSD
+Square (Block),block.xyz,https://block.xyz,Fintech,Bitcoin and crypto integration
+Revolut,revolut.com,https://revolut.com,Fintech,Crypto trading and services
+Robinhood,robinhood.com,https://robinhood.com,Fintech,Crypto trading platform
+SoFi,sofi.com,https://sofi.com,Fintech,Crypto investment services
+Chime,chime.com,https://chime.com,Fintech,Exploring crypto features
+Plaid,plaid.com,https://plaid.com,Fintech,Crypto connectivity APIs
+Wyre (Bolt),sendwyre.com,https://sendwyre.com,Fintech,Crypto payments infrastructure
+MoonPay,moonpay.com,https://moonpay.com,Fintech,Crypto payment infrastructure
+Ramp Network,ramp.network,https://ramp.network,Fintech,Fiat to crypto on-ramp
+Transak,transak.com,https://transak.com,Fintech,Global fiat-to-crypto gateway
+Banxa,banxa.com,https://banxa.com,Fintech,Crypto on/off-ramp
+Simplex,simplex.com,https://simplex.com,Fintech,Crypto payment processing
+Mercuryo,mercuryo.io,https://mercuryo.io,Fintech,Crypto payment widget
+Wealthfront,wealthfront.com,https://wealthfront.com,Fintech,Exploring crypto offerings
+Betterment,betterment.com,https://betterment.com,Fintech,Crypto investment options
+M1 Finance,m1.com,https://m1.com,Fintech,Crypto on platform
+Ally Financial,ally.com,https://ally.com,Fintech,Digital assets exploration
+Checkout.com,checkout.com,https://checkout.com,Fintech,Crypto payment processing
+Adyen,adyen.com,https://adyen.com,Fintech,Crypto merchant services
+Ripple,ripple.com,https://ripple.com,Fintech,Cross-border payments and RLUSD stablecoin
+Stellar Development Foundation,stellar.org,https://stellar.org,Fintech,Blockchain payments network
+R3 Corda,r3.com,https://r3.com,Fintech,Enterprise blockchain solutions
+Digital Asset,digitalasset.com,https://digitalasset.com,Fintech,Enterprise blockchain (DAML)
+ConsenSys,consensys.io,https://consensys.io,Fintech,Ethereum infrastructure and tools
+Alchemy,alchemy.com,https://alchemy.com,Infrastructure,Blockchain development platform
+Infura,infura.io,https://infura.io,Infrastructure,Ethereum and IPFS APIs
+QuickNode,quicknode.com,https://quicknode.com,Infrastructure,Multi-chain node infrastructure
+Blockdaemon,blockdaemon.com,https://blockdaemon.com,Infrastructure,Institutional node infrastructure
+Chainstack,chainstack.com,https://chainstack.com,Infrastructure,Multi-protocol blockchain infrastructure
+Tatum,tatum.io,https://tatum.io,Infrastructure,Blockchain development platform
+Moralis,moralis.io,https://moralis.io,Infrastructure,Web3 development tools
+Covalent,covalenthq.com,https://covalenthq.com,Infrastructure,Blockchain data APIs
+The Graph,thegraph.com,https://thegraph.com,Infrastructure,Indexing protocol for blockchain data
+Blockchair,blockchair.com,https://blockchair.com,Infrastructure,Blockchain search and analytics
+Etherscan,etherscan.io,https://etherscan.io,Infrastructure,Blockchain explorer
+BscScan,bscscan.com,https://bscscan.com,Infrastructure,BNB Chain explorer
+Polygonscan,polygonscan.com,https://polygonscan.com,Infrastructure,Polygon explorer
+Arbiscan,arbiscan.io,https://arbiscan.io,Infrastructure,Arbitrum explorer
+Optimistic Etherscan,optimistic.etherscan.io,https://optimistic.etherscan.io,Infrastructure,Optimism explorer
+Moody's Analytics,moodysanalytics.com,https://moodysanalytics.com,Research,Digital assets research and ratings
+S&P Global,spglobal.com,https://spglobal.com,Research,Crypto indices and data
+Fitch Ratings,fitchratings.com,https://fitchratings.com,Research,Digital assets ratings
+MSCI,msci.com,https://msci.com,Research,Crypto indices and analytics
+Refinitiv (LSEG),lseg.com,https://lseg.com,Data Provider,Crypto market data
+ICE Data Services,theice.com,https://theice.com,Data Provider,Crypto data and indices
+CME Group,cmegroup.com,https://cmegroup.com,Exchange,Bitcoin and Ethereum futures
+Cboe Digital,cboe.com,https://cboe.com,Exchange,Digital asset marketplace
+Nasdaq Digital Assets,nasdaq.com,https://nasdaq.com,Exchange,Digital asset custody platform
+NYSE (ICE),nyse.com,https://nyse.com,Exchange,Bakkt digital assets platform

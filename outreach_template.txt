@@ -1,0 +1,18 @@
+Subject: Stablecoin issuer metrics for [BANK NAME] research
+
+Hi [NAME],
+
+I work with DefiLlama - you might already use our open dashboards for DeFi data.
+
+Quick question: are you currently tracking issuer-level metrics (supply by chain, mint/burn flows, peg deviation) across USDT/USDC/DAI/PYUSD for client notes?
+
+[IF RELEVANT FROM SCORER]: I noticed [COMPANY] recently [SIGNAL FROM WEBSITE - e.g., "published research on tokenized deposits" or "launched a digital assets pilot"].
+
+Many research teams use our Pro API for standardized, auditable stablecoin data with higher rate limits. Some also test LlamaNodes when they need to query chains directly.
+
+I can send a sample stablecoin issuers dashboard + data pack if helpful - takes 2 minutes to review.
+
+Worth a look?
+
+[YOUR NAME]
+~ DefiLlama
